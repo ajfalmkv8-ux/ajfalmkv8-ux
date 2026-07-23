@@ -1,16 +1,34 @@
-## Hi there 👋
+Hi, I'm Muhammed Ajfal 👋
 
-<!--
-**ajfalmkv8-ux/ajfalmkv8-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+About Me
 
-Here are some ideas to get you started:
+I am a freelance digital marketer based in Palakkad and I like helping businesses grow online I work with SEO ands WordPress website design and Google Ads and Meta Ads and content marketing and and graphic design
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I didn't start out in marketing — I began my career in sales. Later I trained in digital marketing at Trazi Digital Academy where I worked on real client projects and gained hands on experience I enjoy learning new strategies improving websites and building digital solutions that actually get results
+Skills
+
+Search Engine Optimization (SEO)
+WordPress Website Design
+Google Ads
+Meta Ads
+Social Media Marketing
+Content Marketing
+Graphic Design
+Local SEO
+Keyword Research
+Google Search Console
+Google Analytics
+Canva
+Adobe Photoshop
+
+Portfolio
+
+🌐 Website: https://ajfal.com
+
+Connect With Me
+
+🌐 Website: https://ajfal.com
+💼 LinkedIn: (https://www.linkedin.com/in/ajfal-mkv/)
+📧 Email: (ajfalmkv8@gmail.com)
+
+Helping businesses build a stronger online presence and one project at a time.
